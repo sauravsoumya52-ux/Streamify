@@ -1132,3 +1132,319 @@ img {
         gap: 6px;
     }
 }
+
+
+
+/* =========================================================
+   FINAL STREAMIFY MOBILE + RESPONSIVE FIX
+   Keep this block at the very end of streamify.css.
+========================================================= */
+
+/* Brand in the mobile header is hidden on desktop */
+.mobile-logo {
+    display: none;
+}
+
+/* Keep the main layout from creating horizontal page overflow */
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    min-width: 320px;
+    overflow-x: hidden;
+}
+
+.main-section {
+    min-width: 0;
+}
+
+.streamify-playlist,
+.streamify-playlist .card {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.streamify-playlist .card {
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+}
+
+.streamify-playlist .card .item {
+    flex-shrink: 0;
+}
+
+/* Tablet and mobile */
+@media screen and (max-width: 768px) {
+    body {
+        padding-bottom: calc(68px + env(safe-area-inset-bottom));
+    }
+
+    .sidebar {
+        display: none !important;
+    }
+
+    .main-section {
+        width: 100% !important;
+        max-width: 100%;
+        min-height: 100vh;
+        margin: 0 !important;
+        padding: 0;
+    }
+
+    .main-section .top-nav {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        width: 100%;
+        height: auto;
+        min-height: 60px;
+        padding: 10px 12px;
+        background: #030303;
+    }
+
+    /* Show brand on phone */
+    .mobile-logo {
+        display: flex !important;
+        flex: 0 1 auto;
+        order: 0;
+        align-items: center;
+        min-width: 0;
+        margin-right: auto;
+    }
+
+    .mobile-logo a {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        color: #fff;
+        text-decoration: none;
+        white-space: nowrap;
+    }
+
+    .mobile-logo img {
+        display: block;
+        flex: 0 0 38px;
+        width: 38px !important;
+        height: 38px !important;
+        max-width: none !important;
+        object-fit: contain;
+    }
+
+    .mobile-logo span {
+        display: inline-block;
+        color: #fff;
+        font-size: 21px;
+        line-height: 1;
+        font-weight: 700;
+        letter-spacing: 0.3px;
+    }
+
+    .main-section .prev-btn,
+    .main-section .nav-right {
+        display: none !important;
+    }
+
+    .main-section .login-btn {
+        display: flex;
+        flex: 0 0 auto;
+        order: 1;
+        align-items: center;
+        gap: 10px;
+        margin: 0 0 0 auto;
+    }
+
+    .main-section .login-btn .sign-up {
+        display: inline-block;
+        color: #b3b3b3;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .main-section .login-btn .Login-up {
+        display: inline-block;
+        padding: 9px 15px;
+        border: 0;
+        border-radius: 24px;
+        background: #fff !important;
+        color: #000 !important;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .main-section .search-box {
+        display: flex;
+        flex: 1 0 100%;
+        order: 2;
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+        height: 44px;
+        margin: 0;
+    }
+
+    .main-section .search-box input {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .streamify-playlist {
+        width: 100%;
+        padding: 17px 12px;
+    }
+
+    .streamify-playlist h2 {
+        margin-bottom: 12px;
+        font-size: 19px;
+        line-height: 1.3;
+    }
+
+    .streamify-playlist .card {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 10px;
+        padding-bottom: 12px;
+    }
+
+    .streamify-playlist .card .item {
+        flex: 0 0 142px;
+        width: 142px;
+        min-width: 142px;
+        padding: 7px;
+    }
+
+    .streamify-playlist .card .item img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+    }
+
+    .streamify-playlist .item h4 {
+        font-size: 13px;
+        line-height: 1.35;
+        overflow-wrap: anywhere;
+    }
+
+    .streamify-playlist .item p {
+        font-size: 11px;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
+
+    /* Play control remains visible on touchscreens */
+    .play-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 38px;
+        height: 38px;
+        right: 11px;
+        bottom: 65px;
+        opacity: 1;
+        transform: none;
+    }
+
+    .play-btn i {
+        font-size: 19px;
+    }
+
+    /* Fixed bottom navigation */
+    .mobile-nav {
+        position: fixed;
+        z-index: 300;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        display: flex !important;
+        align-items: center;
+        justify-content: space-around;
+        width: 100%;
+        min-height: 64px;
+        padding: 7px 10px calc(7px + env(safe-area-inset-bottom));
+        background: #121212;
+        border-top: 1px solid #303030;
+    }
+
+    .mobile-nav a {
+        display: flex;
+        flex: 1 1 0;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        color: #b3b3b3;
+        text-decoration: none;
+        font-size: 11px;
+        font-weight: 600;
+    }
+
+    .mobile-nav a i {
+        font-size: 19px;
+    }
+
+    .mobile-nav a:hover,
+    .mobile-nav a:focus {
+        color: #fff;
+    }
+}
+
+/* Compact phones */
+@media screen and (max-width: 380px) {
+    .main-section .top-nav {
+        padding: 9px 10px;
+        gap: 8px;
+    }
+
+    .mobile-logo img {
+        flex-basis: 32px;
+        width: 32px !important;
+        height: 32px !important;
+    }
+
+    .mobile-logo span {
+        font-size: 18px;
+    }
+
+    .mobile-logo a {
+        gap: 6px;
+    }
+
+    .main-section .login-btn {
+        gap: 7px;
+    }
+
+    .main-section .login-btn .sign-up {
+        font-size: 12px;
+    }
+
+    .main-section .login-btn .Login-up {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .streamify-playlist .card .item {
+        flex-basis: 126px;
+        width: 126px;
+        min-width: 126px;
+    }
+}
+
+/* Desktop: keep the existing sidebar brand and hide mobile brand */
+@media screen and (min-width: 769px) {
+    .mobile-logo {
+        display: none !important;
+    }
+
+    .mobile-nav {
+        display: none !important;
+    }
+}
