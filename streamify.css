@@ -472,3 +472,103 @@ margin: 0 6px;
 .nav-right .install i {
     margin-right: 5px;
 }
+
+/* Universal responsive settings */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* Main container */
+.container {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* Laptop and tablet */
+@media screen and (max-width: 1024px) {
+    .streamify-playlist {
+        padding: 20px;
+    }
+
+    .streamify-playlist .card {
+        gap: 15px;
+        overflow-x: auto;
+    }
+
+    .streamify-playlist .card .item {
+        min-width: 160px;
+    }
+}
+
+/* Mobile screens */
+@media screen and (max-width: 768px) {
+    .sidebar {
+        display: none;
+    }
+
+    .main-content {
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+    }
+
+    .streamify-playlist {
+        padding: 15px;
+    }
+
+    .streamify-playlist h2 {
+        font-size: 19px;
+    }
+
+    .streamify-playlist .card {
+        display: flex;
+        overflow-x: auto;
+        gap: 12px;
+    }
+
+    .streamify-playlist .card .item {
+        min-width: 145px;
+    }
+
+    .bottom {
+        width: 100%;
+        padding: 10px;
+    }
+}
+
+/* Small mobile screens */
+@media screen and (max-width: 480px) {
+    .streamify-playlist {
+        padding: 10px;
+    }
+
+    .streamify-playlist h2 {
+        font-size: 17px;
+    }
+
+    .streamify-playlist .card .item {
+        min-width: 130px;
+    }
+
+    .bottom {
+        padding: 8px;
+    }
+}
