@@ -1051,3 +1051,84 @@ img {
         animation-duration: 0.01ms !important;
     }
 }
+
+
+
+/* =========================================================
+   MOBILE STREAMIFY LOGO
+   Requires <div class="mobile-logo"> inside .top-nav in HTML.
+========================================================= */
+
+.mobile-logo {
+    display: none;
+    flex: 0 0 auto;
+    align-items: center;
+    min-width: 0;
+}
+
+.mobile-logo a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.mobile-logo img {
+    display: block;
+    width: 38px;
+    height: 38px;
+    max-width: none;
+    object-fit: contain;
+    flex: 0 0 38px;
+}
+
+.mobile-logo span {
+    display: inline-block;
+    color: #ffffff;
+    font-size: 21px;
+    line-height: 1;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Show the logo when the desktop sidebar is hidden */
+@media screen and (max-width: 768px) {
+    .mobile-logo {
+        display: flex;
+        order: 0;
+    }
+
+    .main-section .top-nav {
+        align-items: center;
+    }
+
+    .main-section .login-btn {
+        order: 1;
+        margin-left: auto;
+        flex: 0 0 auto;
+    }
+
+    .main-section .search-box {
+        order: 2;
+        flex: 1 1 100%;
+        width: 100%;
+    }
+}
+
+/* Smaller phones */
+@media screen and (max-width: 360px) {
+    .mobile-logo img {
+        width: 32px;
+        height: 32px;
+        flex-basis: 32px;
+    }
+
+    .mobile-logo span {
+        font-size: 18px;
+    }
+
+    .mobile-logo a {
+        gap: 6px;
+    }
+}
