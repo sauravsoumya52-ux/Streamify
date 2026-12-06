@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Streamify- Your favourite music is here</title>
+    <link rel="stylesheet" href="streamify.css">
+    <link rel="icon" href="streamify.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+    <div class="sidebar">
+       <div class="sidebar-nav">
+           <div class="logo">
+    <a href="#">
+        <img src="streamify.png" alt="Streamify Logo">
+        <span>Streamify</span>
+    </a>
+</div>
+           <ul>
+               <li><a href="">
+                   <span><i class="fa-solid fa-house"></i></span>
+                   <span>Home</span>
+               </a></li>
+               <li>
+                   <a href="">
+                   <span><i class="fa-solid fa-magnifying-glass"></i></span>
+                   <span>Search</span>
+                </a>
+            </li>
+            </ul>
+        </div>
+        <div class="sidebar-nav box2">
+           <ul>
+               <li><a href="">
+                   <span><i class="fa-solid fa-book"></i></span>
+                   <span class="library">Your Library</span>
+               </a></li>
+               <li>
+                  <div class="sidebar-scroll">
+    <div class="create-playlist">
+    <h4>Create your first playlist</h4>
+    <p>It's easy, we'll help you</p>
+    <button onclick="createPlaylist()">Create playlist</button>
+</div>
+
+<div class="browse-podcasts">
+    <h4>Let's find some podcasts to follow</h4>
+    <p>We'll keep you updated on new episodes</p>
+    <button onclick="browsePodcasts()">Browse podcasts</button>
+</div>
+</div>
+            </li>
+            </ul>
+         <div class="privacy">
+        <ul>
+            <li>
+                <a href="">Legal</a>
+                <a href="">Safety & Privacy</a>
+                <a href="">Privacy Policy</a>
+            </li>
+            <li>
+                <a href="">Cookies</a>
+                <a href="">About Ads</a>
+                <a href="">Accessiblity</a>
+            </li>
+            <li>
+                <a href="">Cookies</a>
+            </li>
+        </ul>
+    </div>
+    <div class="eng-btn">
+        <button>English</button>
+    </div>
+</div>
+</div>
+<!--................Main Section Starts From Here.....................-->
+    <div class="main-section">
+    <div class="top-nav">
+
+        <div class="prev-btn">
+            <button><i class="fa-solid fa-angle-left"></i></button>
+            <button><i class="fa-solid fa-angle-right"></i></button>
+        </div>
+        <div class="login-btn">
+            <button class="sign-up">Sign Up</button>
+            <button class="Login-up">Login</button>
+        </div>
+<div class="search-box">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <input type="text" id="searchInput"
+        placeholder="What do you want to play?">
+</div>
+<div class="nav-right">
+    <a href="#" class="premium">Premium</a>
+    <a href="#" class="support">Support</a>
+    <a href="#" class="download">Download</a>
+    <span class="divider"></span>
+    <a href="#" class="install">
+        <i class="fa-solid fa-circle-down"></i>
+        Install App
+    </a>
+</div>
+    </div>
+    <div class="streamify-playlist">
+        <h2>Trending songs</h2>
+        <div class="card">
+            <div class="item">
+                <img src="Luxury.jpg" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>Luxury</h4>
+                <p>Cheema Y, Gur Sidhu</p>
+            </div>
+            <div class="item">
+                <img src="szn1.png" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>Straight Up</h4>
+                <p>Karan Aujla, Mxrci</p>
+            </div>
+            <div class="item">
+                <img src="i met her again.jpg" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>I Met Her Again</h4>
+                <p>Maan Panu, Tav</p>
+            </div>
+            <div class="item">
+                <img src="nitrous.jpg" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>MSG(feat.SZA)</h4>
+                <p>Don Toliver, SZA</p>
+            </div>
+            <div class="item">
+                <img src="aeroplane.jpg" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>Aeroplane-From "Thinke Indie"</h4>
+                <p>Paal Dabba</p>
+            </div>
+            <div class="item">
+                <img src="gta6.webp" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>Flower In A Hurricane(feat.Tame Impala,SZA,King Gizzard & the Lizard Wizard)[From GTAVI:Original Score]</h4>
+                <p>Tame Impala, SZA</p>
+            </div>
+            <div class="item">
+                <img src="szn1.png" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>Ashke</h4>
+                <p>Karan Aujla, Mxrci</p>
+            </div>
+            <div class="item">
+                <img src="sicario.png" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>Aura</h4>
+                <p>Shubh</p>
+            </div>
+             <div class="item">
+                <img src="hood talk.webp" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>Hood Talk</h4>
+                <p>YUNG DSA, Starboibeatz</p>
+            </div>
+        </div>
+    </div>
+    <div class="streamify-playlist">
+        <h2>Popular albums and singles</h2>
+        <div class="card">
+            <div class="item">
+                <img src="szn1.png" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>Aujla Szn1</h4>
+                <p>Karan Aujla, Mxrci</p>
+            </div>
+            <div class="item">
+                <img src="navaan sandhu.jpg" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>Bipolar</h4>
+                <p>Navaan Sandhu</p>
+            </div>
+            <div class="item">
+                <img src="saiyaara.jpg" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>Saiyaara(From"Saiyaara")</h4>
+                <p>Tanishk Bagchi, Faheem Abdullah, Arsalan Nizami, Irshad Kamil</p>
+            </div>
+            <div class="item">
+                <img src="Lunch break.jpg" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>Lunch Break</h4>
+                <p>Seedhe Maut</p>
+            </div>
+            <div class="item">
+                <img src="talwiinder.jpg" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>Pal Pal From Talwiinder</h4>
+                <p>Talwiinder</p>
+            </div>
+            <div class="item">
+                <img src="aashique2.jpg" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>Aashique 2</h4>
+                <p>Mithoon, Ankit Tiwari, Jeet Gannguli</p>
+            </div>
+            <div class="item">
+                <img src="making memories.jpg" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>Making Memories</h4>
+                <p>Karan Aujla</p>
+            </div>
+            <div class="item">
+                <img src="young goat.jpg" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>Young G.O.A.T</h4>
+                <p>Cheema Y, Gur Sidhu</p>
+            </div>
+             <div class="item">
+                <img src="sicario.png" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>Sicario</h4>
+                <p>Shubh</p>
+            </div>
+             <div class="item">
+                <img src="brown rang.jpg" alt="">
+                <div class="play-btn">
+                    <span><i class="fa-solid fa-circle-play"></i></span>
+                </div>
+                <h4>International Villagers</h4>
+                <p>Yo Yo Honey Singh</p>
+            </div>
+        </div>
+    </div>
+        </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,474 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #030303;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* Sidebar */
+.sidebar {
+    width: 300px;
+    background: #0b0b0b;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    padding: 10px;
+    box-sizing: border-box;
+}
+/* Sidebar Navigation */
+.sidebar-nav {
+    background: #111111;
+    border-radius: 10px;
+    padding: 20px 10px;
+    margin-bottom: 10px;
+}
+/* Logo */
+.sidebar-nav .logo {
+    width: 100%;
+}
+.sidebar-nav .logo a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+/* Logo Image */
+.sidebar-nav .logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+/* Streamify Text */
+.sidebar-nav .logo span {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+.sidebar-nav ul {
+    list-style: none;
+}
+.sidebar-nav ul li{
+    padding: 10px 20px;
+}
+.sidebar-nav ul li a:hover{
+    color: #fff;
+}
+.sidebar-nav ul li a{
+    text-decoration: none;
+    color: #b3b3b3;
+    font-size: 16px;
+    font-weight: 600;
+}
+.sidebar-nav ul li a i{
+    font-size: 20px;
+    margin-right: 10px;
+}
+.library::after {
+    content: '+';
+    float: right;
+    text-align: center;
+    color: gray;
+    border-radius: 70%;
+    font-size: 30px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+.library:hover::after {
+    color: white;
+}
+.create-playlist,
+.browse-podcasts {
+    background: #242424;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Section hover effect */
+.create-playlist:hover,
+.browse-podcasts:hover {
+    background: #333333;
+}
+
+/* Heading */
+.create-playlist h4,
+.browse-podcasts h4 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+/* Paragraph */
+.create-playlist p,
+.browse-podcasts p {
+    color: #b3b3b3;
+    margin-bottom: 20px;
+}
+
+/* Button */
+.create-playlist button,
+.browse-podcasts button {
+    background: white;
+    color: black;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Button hover */
+.create-playlist button:hover,
+.browse-podcasts button:hover {
+    transform: scale(1.05);
+    background: #eeeeee;
+}
+.sidebar-scroll{
+    height: 220px;
+    overflow-y: auto;
+}
+.sidebar-scroll::-webkit-scrollbar{
+    background: transparent;
+}
+.sidebar-scroll::-webkit-scrollbar-thumb{
+    background: transparent;
+    width: 10%;
+}
+.sidebar-scroll:hover::-webkit-scrollbar-thumb{
+    background: #5c5b5b;
+    width: 5%;
+}
+.create-playlist h4{
+    color: #fff;
+    font-size: 15px;
+}
+.create-playlist p{
+    color: #fff;
+    font-size: 12px;
+    margin: 12px 0;
+}
+.create-playlist button{
+    padding: 8px 15px;
+    border: 0;
+    outline: 0;
+    border-radius: 20px;
+    font-weight: 600;
+}
+.browse-podcasts h4{
+    color: #fff;
+    font-size: 15px;
+}
+.browse-podcasts p{
+    color: #fff;
+    font-size: 12px;
+    margin: 12px 0;
+}
+.browse-podcasts button{
+    padding: 8px 15px;
+    border: 0;
+    outline: 0;
+    border-radius: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.privacy ul li a{
+text-decoration: none;
+color: #818080;
+font-size: 11px;
+font-weight: 600;
+margin: 0 6px;
+}
+.privacy ul li a:hover{
+    text-decoration: underline;
+    color: #dbdada;
+}
+.privacy ul{
+    list-style: none;
+    margin-top: 20px;
+}
+.privacy ul li{
+    padding: 0 12px;
+    padding-bottom: 8%;
+}
+.eng-btn{
+    padding: 20px 30px;
+}
+.eng-btn button{
+    padding: 10px 30px;
+    background: transparent;
+    border: 0;
+    outline: none;
+    color: #ffffff;
+    border: 1px solid #818080;
+    border-radius: 20px;
+    margin: 20px 0;
+}
+.eng-btn button:hover{
+    padding: 11px 31px;
+    border: 1px solid #fff;
+}
+.main-section {
+    margin-left: 300px;
+    background: #181818;
+    height: 100vh;
+}
+/* Main Section */
+.main-section {
+    margin-left: 300px;
+    background-color: #181818;
+    min-height: 100vh;
+}
+/* Top Navigation */
+.main-section .top-nav {
+    width: 100%;
+    height: 80px;
+    padding: 0 30px;
+    box-sizing: border-box;
+    background-color: #030303;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+/* Previous and Next Buttons */
+.main-section .prev-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.main-section .prev-btn button {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #838181;
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.main-section .prev-btn button:hover {
+    color: white;
+    transform: scale(1.1);
+}
+/* Sign Up and Login Section */
+.main-section .login-btn {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-left: auto;
+}
+/* Sign Up Button */
+.main-section .login-btn .sign-up {
+    background: transparent;
+    border: none;
+    color: #b3b3b3;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.main-section .login-btn .sign-up:hover {
+    color: white;
+}
+/* Login Button */
+.main-section .login-btn .Login-up {
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.main-section .login-btn .Login-up:hover {
+    background-color: #eeeeee;
+    transform: scale(1.05);
+}
+.main-section .sign-up {
+    background: transparent;
+    border: none;
+    color: #b3b3b3;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.main-section .Login-up {
+    background: white;
+    color: black;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.main-section .login-btn .Login-up {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border: none !important;
+    border-radius: 30px;
+    padding: 14px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    display: inline-block;
+}
+.main-section .login-btn .Login-up:hover {
+    transform: scale(1.05);
+    background-color: #f0f0f0 !important;
+}
+.streamify-playlist {
+    padding: 20px 40px;
+    background: #121212;
+}
+.streamify-playlist h2 {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+/* Horizontal card layout */
+.streamify-playlist .card {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 15px;
+}
+/* Individual card */
+.streamify-playlist .card .item {
+    min-width: 180px;
+    width: 180px;
+    position: relative;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.streamify-playlist .card .item:hover {
+    background: #282828;
+}
+/* Album image */
+.streamify-playlist .card .item img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+}
+/* Song title */
+.streamify-playlist .item h4 {
+    color: white;
+    margin-top: 10px;
+    font-size: 15px;
+}
+/* Artist name */
+.streamify-playlist .item p {
+    color: #b3b3b3;
+    font-size: 13px;
+    margin-top: 5px;
+}
+/* Green play button */
+.play-btn {
+    position: absolute;
+    right: 18px;
+    bottom: 75px;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: #1ed760;
+    color: black;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+}
+/* Show button on hover */
+.item:hover .play-btn {
+    opacity: 1;
+    transform: translateY(0);
+}
+.play-btn:hover {
+    background: #1fdf64;
+    transform: scale(1.08);
+}
+/* Horizontal scrollbar */
+.streamify-playlist .card::-webkit-scrollbar {
+    height: 6px;
+}
+.streamify-playlist .card::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 10px;
+}
+.streamify-playlist .card::-webkit-scrollbar-track {
+    background: #222;
+}
+.search-box {
+    display: flex;
+    align-items: center;
+    background: #242424;
+    width: 350px;
+    height: 48px;
+    border-radius: 30px;
+    padding: 0 15px;
+    gap: 12px;
+    border: 2px solid transparent;
+    transition: 0.3s;
+}
+.search-box i {
+    color: #b3b3b3;
+    font-size: 20px;
+}
+.search-box input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 14px;
+    width: 100%;
+}
+.search-box input::placeholder {
+    color: #b3b3b3;
+}
+.search-box:focus-within {
+    border: 2px solid white;
+    background: #2a2a2a;
+}
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-left: auto;
+}
+.nav-right a {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    color: #b3b3b3;
+    transition: 0.3s;
+}
+.nav-right a:hover {
+    color: #fff;
+    transform: scale(1.05);
+}
+.nav-right .divider {
+    height: 25px;
+    width: 1px;
+    background: #727272;
+}
+.nav-right .install {
+    color: #fff;
+    font-size: 13px;
+}
+.nav-right .install i {
+    margin-right: 5px;
+}
